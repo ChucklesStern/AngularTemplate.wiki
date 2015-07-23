@@ -3,8 +3,7 @@ ___Welcome to the AngularTemplate wiki!___
 ___Looking to create an Angular Project from scratch? Here is where you start___
 ___(I am assuming you are using GitBash along with Sublime text editor along with the coder-camps angular module installed)___
 
-1. -Ensure your main folder https://github.com/ChucklesStern/AngularTemplate___
-___has the following sub-folders "public" https://github.com/ChucklesStern/AngularTemplate/tree/master/public and "views" https://github.com/ChucklesStern/AngularTemplate/tree/master/views___
+1. -Ensure your main folder https://github.com/ChucklesStern/AngularTemplate has the following sub-folders "public" https://github.com/ChucklesStern/AngularTemplate/tree/master/public and "views" https://github.com/ChucklesStern/AngularTemplate/tree/master/views
 
 2. Inside of "public" https://github.com/ChucklesStern/AngularTemplate/tree/master/public have three folders "css", "javascript", and "views"
 
