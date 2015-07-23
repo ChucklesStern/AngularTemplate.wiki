@@ -9,7 +9,7 @@ ___(I am assuming you are using GitBash along with Sublime text editor along wit
 
 3. Inside javascript https://github.com/ChucklesStern/AngularTemplate/tree/master/public/javascript have two folders for "controllers" and "services" and one .js file called "app.js" https://github.com/ChucklesStern/AngularTemplate/blob/master/public/javascript/app.js
 
-3a. the app.js file will contain the state and url of each new page that you will navigate to if the url changes 
+3a. the app.js file will contain the state and url of each new page that users will navigate to whenever the url changes as in "/aboutus" or "/signup" or "/learnmore"
 
 4. Inside "controllers" create your homecontroller.js file https://github.com/ChucklesStern/AngularTemplate/blob/master/public/javascript/controllers/HomeController.js
 
